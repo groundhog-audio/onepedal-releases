@@ -2,14 +2,23 @@
 
 Copyright (c) 2026 Groundhog Audio LLC. All rights reserved.
 
+Effective Date: December 6, 2026
+
 This End-User License Agreement ("Agreement") is between you and
 Groundhog Audio LLC ("Groundhog Audio") and governs your use of the
-OnePedal application and any installers, binaries, updates, patches,
-and bundled assets — including impulse response files, audio samples,
-neural-model weights, and presets — distributed by Groundhog Audio
-(collectively, the "Software"). By downloading, installing, or using
-the Software, you agree to be bound by this Agreement. If you do not
-agree, do not download, install, or use the Software.
+OnePedal desktop application, audio plugin, and mobile application,
+and any installers, binaries, updates, patches, and bundled assets —
+including impulse response files, audio samples, neural-model weights,
+and presets — distributed by Groundhog Audio (collectively, the
+"Software"). By downloading, installing, or using the Software, you
+agree to be bound by this Agreement. If you do not agree, do not
+download, install, or use the Software.
+
+Your OnePedal account, purchases, subscriptions, and hosted services
+such as tone matching, community tones, and sync are governed by the
+OnePedal Terms of Service (the "Terms"), available within the Software
+and on Groundhog Audio's website. Section 11 explains how this
+Agreement and the Terms work together.
 
 ## 1. License Grant
 
@@ -26,12 +35,14 @@ Groundhog Audio discontinues free or trial access.
 subscription, and terminates automatically upon expiration,
 cancellation, or non-payment.
 
-(c) One-time purchase (perpetual) — perpetual, subject to termination
-for breach of this Agreement.
+(c) One-time lifetime purchase — carries no recurring fee and no
+expiration date, and continues for as long as Groundhog Audio offers
+the Software, as described in the Terms, subject to termination for
+breach of this Agreement.
 
-(d) Hardware-bundled lifetime license — perpetual, granted in
-connection with your purchase of an associated OnePedal hardware
-unit, subject to termination for breach of this Agreement.
+(d) Hardware-bundled lifetime license — the same duration as (c),
+granted in connection with your purchase of an associated OnePedal
+hardware unit, subject to termination for breach of this Agreement.
 
 All licenses under this Agreement are non-transferable except as
 expressly permitted by Groundhog Audio.
@@ -130,9 +141,8 @@ REVENUE, DATA, OR USE, ARISING OUT OF OR RELATED TO THIS AGREEMENT OR
 THE SOFTWARE, WHETHER IN CONTRACT, TORT, OR OTHERWISE, EVEN IF ADVISED
 OF THE POSSIBILITY OF SUCH DAMAGES. GROUNDHOG AUDIO'S TOTAL CUMULATIVE
 LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE SOFTWARE
-SHALL NOT EXCEED THE AMOUNTS YOU PAID TO GROUNDHOG AUDIO FOR THE
-SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO
-LIABILITY, OR FIFTY U.S. DOLLARS ($50), WHICHEVER IS GREATER.
+SHALL NOT EXCEED THE TOTAL AMOUNT YOU HAVE PAID TO GROUNDHOG AUDIO FOR
+THE SOFTWARE, OR FIFTY U.S. DOLLARS ($50), WHICHEVER IS GREATER.
 
 Nothing in this section limits or excludes liability for: (a) death
 or personal injury caused by negligence; (b) fraud or fraudulent
@@ -141,14 +151,16 @@ or limited under applicable law. To the extent the foregoing
 limitations are held unenforceable, Groundhog Audio's liability shall
 be limited to the greatest extent permitted by applicable law.
 
-## 9. Governing Law
+## 9. Governing Law and Dispute Resolution
 
 This Agreement shall be governed by and construed in accordance with
 the laws of the State of Delaware, without regard to its
-conflict-of-laws principles. The parties consent to exclusive
-jurisdiction and venue in the state and federal courts located in
-New Castle County, Delaware for any dispute arising out of or
-relating to this Agreement.
+conflict-of-laws principles. Any dispute arising out of or relating
+to this Agreement or the Software will be resolved under the dispute
+resolution provisions of the Terms — including informal resolution,
+binding individual arbitration, the class action waiver, the
+small-claims and injunctive-relief exceptions, and your right to opt
+out — which are incorporated into this Agreement by reference.
 
 ## 10. Consumer Rights
 
@@ -158,11 +170,12 @@ European Union, United Kingdom, and Australia), nothing in this
 Agreement limits or excludes those rights, and this Agreement applies
 only to the maximum extent permitted by those laws.
 
-## 11. Entire Agreement
+## 11. Relationship to the Terms; Entire Agreement
 
-This Agreement constitutes the entire agreement between you and
-Groundhog Audio regarding the Software and supersedes all prior or
-contemporaneous understandings.
+This Agreement and the Terms together constitute the entire agreement
+between you and Groundhog Audio regarding the Software and supersede
+all prior or contemporaneous understandings. If this Agreement and the
+Terms conflict, the Terms control.
 
 ---
 
